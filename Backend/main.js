@@ -26,6 +26,8 @@ app.post('/api/process', (req, res) => {
     }
 })
 
+console.log("hello")
+
 
 app.listen(PORT, () => {
     console.log(`Server is running on ${PORT}`)
